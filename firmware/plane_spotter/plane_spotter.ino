@@ -5,7 +5,7 @@
 // Screens (the device changes state every ~5 s for the camera):
 //   OVERHEAD  closest plane: callsign, airline, type, altitude, speed, distance, a bearing arrow, planes in range
 //   RADAR     green sweep centred on where it is, every plane a blip, the closest one boxed
-// Held back for the second act, BOOT tap: SPOTTER LOCK, follows the closest plane full screen, tells you which way to
+// Held back for the second act, BOOT tap: CLOSEST PLANE ALERT, follows the closest plane full screen, tells you which way to
 //   look, and the RGB LED pulses cyan, then flashes green when a plane is within 5 km.
 // BOOT hold 1.5 s: DEMO mode (realistic YVR traffic, no Wi-Fi needed), so filming never stalls. Hold again to leave it.
 // Data: adsb.lol (free, no key), every 6 s; falls back to OpenSky; falls back to demo if both fail.
@@ -284,7 +284,7 @@ void drawRadar() {
 
 void drawLock() {
   bool near = closest >= 0 && planes[closest].distKm <= LOCK_KM;
-  header(near ? "SPOTTER LOCK  LOOK UP" : "SPOTTER LOCK", near ? C_CYAN : C_GREEN);
+  header(near ? "CLOSEST PLANE ALERT  LOOK UP" : "CLOSEST PLANE ALERT", near ? C_CYAN : C_GREEN);
   if (closest < 0) return;
   Plane &p = planes[closest];
   uint32_t ms = millis();

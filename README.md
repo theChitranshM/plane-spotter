@@ -20,7 +20,7 @@ it shows the real planes over wherever you put it, live, every 6 seconds. free d
 |---|---|
 | plug it in | a radar ping, it works out where it is, then the closest plane: callsign, airline, type, altitude, speed, how far, and an arrow to it |
 | wait 5 seconds | a green radar sweep, every plane a blip, the closest one boxed |
-| tap BOOT | **spotter lock.** follows the closest plane full screen and tells you which way to look. the led breathes cyan |
+| tap BOOT | **closest plane alert.** follows the closest plane full screen and tells you which way to look. the led breathes cyan |
 | a plane comes within 5 km | the screen says `LOOK UP` and the led flashes green |
 | hold BOOT 1.5 s | demo mode: realistic airliner traffic around you, no wifi needed. hold again to go back to live |
 | no wifi, or the internet is down | it says so in the corner and plays demo traffic until it's back |
